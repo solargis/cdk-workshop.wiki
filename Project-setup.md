@@ -7,4 +7,4 @@ Install npm dependencies:
 
     npm install
 
-> Alternatively, download extract [step0-repository.zip](files/step0-repository.zip) archive
+> Alternatively, download and extract [cdk-workshop-repo.zip](files/cdk-workshop-repo.zip) archive
