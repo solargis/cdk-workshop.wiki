@@ -21,5 +21,5 @@ Save provided AWS credentials to file (homedir): `~/.aws/credentials`
 > To use **AWS profile** - prefix all cdk commands with `AWS_PROFILE=[myprofile]`<br>e.g. 
 `AWS_PROFILE=sandbox cdk ls`
 
-> To use **own AWS account** - launch `cdk bootstrap` command to initialize CDK resources in AWS<br>
-Takes few minutes to complete. This is already done in the provided account. 
+> To use **own AWS account** - launch `cdk bootstrap` command to initialize CDK resources in AWS
+> It takes few minutes to complete. This is already done in the provided account. 
