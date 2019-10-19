@@ -3,6 +3,8 @@ Add npm dependencies:
     npm install --save @aws-cdk/aws-s3 @aws-cdk/aws-s3-deployment app-root-path
     npm install --save-dev @types/app-root-path @types/node
 
+Create directory `./lib/web`
+
 Add static HTML file to: `./lib/web/index.html`
 
     Hello from CDK
