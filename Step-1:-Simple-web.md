@@ -46,4 +46,4 @@ Deploy stack with simple web:
     cdk deploy
 
 - Open browser and navigate to web bucket URL returned as output `WebBucketUrl`
-- Check S3 bucket content in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console)
+- Check S3 bucket content in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console "userXY/userXYuserXY"): **Services > S3**
