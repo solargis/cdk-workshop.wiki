@@ -65,4 +65,102 @@ Update `api:build` script in `./package.json`
 
 ## 5.3 Define cloud resources for Pin API
 
-TODO
+Add CORS utils into `./cdk/cors.utils.ts`
+
+    import { IResource, MockIntegration, PassthroughBehavior } from '@aws-cdk/aws-apigateway';
+    
+    export function addCorsOptions(apiResource: IResource, ...customHeaders: string[]) {
+      apiResource.addMethod('OPTIONS', new MockIntegration({
+        integrationResponses: [{
+          statusCode: '200',
+          responseParameters: {
+            'method.response.header.Access-Control-Allow-Headers':
+              "'Content-Type,X-Amz-Date,Authorization,X-Api-Key,X-Amz-Security-Token,X-Amz-User-Agent"
+              + (customHeaders && customHeaders.length ? ',' + customHeaders.join(',') : '') + "'",
+            'method.response.header.Access-Control-Allow-Origin': "'*'",
+            'method.response.header.Access-Control-Allow-Credentials': "'false'",
+            'method.response.header.Access-Control-Allow-Methods': "'OPTIONS,GET,PUT,POST,PATCH,DELETE'",
+          },
+        }],
+        passthroughBehavior: PassthroughBehavior.NEVER,
+        requestTemplates: {
+          "application/json": "{\"statusCode\": 200}"
+        },
+      }), {
+        methodResponses: [{
+          statusCode: '200',
+          responseParameters: {
+            'method.response.header.Access-Control-Allow-Headers': true,
+            'method.response.header.Access-Control-Allow-Methods': true,
+            'method.response.header.Access-Control-Allow-Credentials': true,
+            'method.response.header.Access-Control-Allow-Origin': true,
+          },
+        }]
+      })
+    }
+
+Define S3 Bucket and DynamoDB table for Pin API: `./cdk/cdk-workshop-stack.ts`
+
+    import { CfnOutput, Construct, RemovalPolicy, Stack, StackProps } from '@aws-cdk/core';
+    import { AttributeType, BillingMode, Table } from '@aws-cdk/aws-dynamodb';
+
+    // ...
+
+    // S3 bucket for hosting pin images
+    const imageBucket = new Bucket(this, 'ImageBucket');
+
+    // DynamoDB table to store pins
+    const pinTable = new Table(this, 'PinTable', {
+      partitionKey: {
+        name: 'pointUrl',
+        type: AttributeType.STRING
+      },
+      billingMode: BillingMode.PAY_PER_REQUEST,
+      removalPolicy: RemovalPolicy.DESTROY
+    });
+
+Define CDK Lambda handler for Pin API: `./cdk/cdk-workshop-stack.ts`
+
+    const pinHandler = new Function(this, 'PinHandler', {
+      code: apiCode,
+      runtime: Runtime.NODEJS_10_X,
+      handler: 'pin-lambda.handler',
+      environment: { // pass environment variables from CDK resources
+        IMAGE_BUCKET: imageBucket.bucketName,
+        PIN_TABLE: pinTable.tableName
+      }
+    });
+    // grant access to image bucket and pin table
+    imageBucket.grantReadWrite(pinHandler);
+    pinTable.grantReadWriteData(pinHandler);
+
+Define Pin API Endpoints: `./cdk/cdk-workshop-stack.ts`
+
+    const api = // ...
+
+    const pinApi = api.root.addResource('pin');
+ 
+    // OPTIONS /pin
+    addCorsOptions(pinApi);
+    // ANY /pin
+    pinApi.addMethod('ANY', new LambdaIntegration(pinHandler));
+ 
+    const pinPointApi = pinApi.addResource('{pointUrl}');
+ 
+    // OPTIONS /pin/{pointUrl}
+    addCorsOptions(pinPointApi);
+    // ANY /pin/{pointUrl}
+    pinPointApi.addMethod('ANY', new LambdaIntegration(pinHandler));
+
+Build API and deploy
+
+    npm run api:build
+    cdk deploy
+
+- Test in browser: https://XXXXXXXXXX.execute-api.eu-central-1.amazonaws.com/prod/pin
+- Post new pin: POST /pin
+
+      curl 'https://XXXXXXXXXX.execute-api.eu-central-1.amazonaws.com/prod/pin' -H 'Content-Type: application/json' -d @pin-request.json
+
+- Test again in browser: https://XXXXXXXXXX.execute-api.eu-central-1.amazonaws.com/prod/pin
+- Check resources in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console): **S3** imagebucket, **DynamoDB** pintable
