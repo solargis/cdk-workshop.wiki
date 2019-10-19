@@ -48,9 +48,8 @@ Add build scripts into `./package.json`
 Test Angular production build:
 - `npm run web:build`
 - `npm install -g http-server`
-- `cd dist/web`
-- `http-server -p 8000` (Ctrl+C to stop)
-- Open in browser: http://localhost:8000
+- `http-server dist/web` (Ctrl+C to stop)
+- Open in browser: http://localhost:8080
 
 Build and deploy
 
