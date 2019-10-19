@@ -28,7 +28,8 @@ Initial repository content:
 Run CDK commands:
 - **`cdk ls`** - list stacks in current CDK application
 - **`cdk synth`** - synthetize CloudFormation stack template
-- **`cdk diff`** - show changes between deployed CloudFormation stack and current stack in CDK code<br>Shows unauthorized error, this is OK for now
+- **`cdk diff`** - show changes between deployed CloudFormation stack and current stack in CDK code
+> Shows unauthorized error, this is OK for now
 
 ## Add user to stack name
 
