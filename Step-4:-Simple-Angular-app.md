@@ -56,3 +56,65 @@ Build and deploy
 
     npm run build
     cdk deploy
+
+## 4.3 Integrate Simple API into Angular app
+
+Add Angular config factory: `./lib/web/src/app/config.ts`
+
+    import { Meta } from '@angular/platform-browser';
+ 
+    export class Config {
+      apiBaseUrl: string
+    }
+ 
+    export function configFactory(meta: Meta): Config {
+      // read API base url from <meta> tag
+      const apiBaseMeta = meta.getTag('name=x-api-base');
+      return {
+        apiBaseUrl: apiBaseMeta.content
+      };
+    }
+
+Update app component to display hello message from API: `./lib/web/src/app/app.component.ts`
+
+    import { HttpClient } from '@angular/common/http';
+    import { Component, OnInit } from '@angular/core';
+    import { Observable } from 'rxjs';
+    import { Config } from './config';
+
+    <!-- in the template -->
+    <pre>{{ hello$ | async | json }}</pre>
+
+    export class AppComponent implements OnInit {
+      title = 'cdk-workshop web';
+ 
+      hello$: Observable<any>;
+ 
+      constructor(private config: Config, private http: HttpClient) {}
+ 
+      ngOnInit(): void {
+        this.hello$ = this.http.get(this.config.apiBaseUrl + 'hello');
+      }
+    }
+
+Add config provider in Angular module: `./lib/web/src/app/app.module.ts`
+
+    import { HttpClientModule } from '@angular/common/http';
+    import { Config, configFactory } from './config';
+    
+      // module imports
+      imports: [
+        BrowserModule,
+        HttpClientModule
+      ],
+      providers: [
+        // provide Config via configFactory
+        { provide: Config, useFactory: configFactory, deps: [Meta] }
+      ],
+
+Build and deploy
+
+    npm run build
+    cdk deploy
+
+- Test in browser
