@@ -95,7 +95,7 @@ Deploy simple API:
 
     cdk deploy
 
-- Inspect Lambda in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console): **Services > Lambda**
+- Inspect Lambda in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console "userXY/userXYuserXY"): **Services > Lambda**
 - Go to **Monitoring > View logs in CloudWatch** to inspect logs from lambda handler
 - Create test event: Select a test event > Configure test events > Select template "Amazon API Gateway AWS Proxy"
 - Run Lambda test in AWS Console
