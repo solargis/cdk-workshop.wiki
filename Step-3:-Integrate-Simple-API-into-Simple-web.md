@@ -132,6 +132,8 @@ Integrate `WebIndex` into the stack: `./cdk/cdk-workshop-stack`
 
     import { WebIndex } from './web-index';
  
+        const webDeployment = new BucketDeployment // ...
+
         // properties required by WebIndex
         const webIndex = new WebIndex(this, 'WebIndex', {
           apiBaseUrl: api.url, // pass API Gateway URL here
