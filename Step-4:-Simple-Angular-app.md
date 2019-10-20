@@ -21,7 +21,7 @@ Extract Angular app code from [step4-angular.zip](files/step4-angular.zip) into 
     ./lib/web/src/main.ts                             - Angular bootstrap javascript code
     ./lib/web/src/polyfills.ts                        - default polyfills
     ./lib/web/src/styles.scss                         - root SCSS styles
-    ./lib/web/browserlist                             - defined target browsers
+    ./lib/web/browserslist                            - defined target browsers
     ./lib/web/tsconfig.app.json                       - TypeScript configuration for app
     ./lib/tsconfig.web.json                           - generic TypeScript config for web
     ./angular.json                                    - Angular CLI config file
