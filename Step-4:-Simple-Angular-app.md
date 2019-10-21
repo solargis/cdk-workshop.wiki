@@ -7,7 +7,7 @@ Install Angular CLI:
 Add npm dependencies:
 
     npm install --save @angular/animations @angular/common @angular/compiler @angular/core @angular/forms @angular/platform-browser @angular/platform-browser-dynamic rxjs@6.4.0 tslib zone.js@0.9.1
-    npm install --save-dev @angular-devkit/build-angular @angular/cli @angular/compiler-cli @angular/language-service trash-cli typescript@3.5.3
+    npm install --save-dev @angular-devkit/build-angular @angular/cli @angular/compiler-cli @angular/language-service trash-cli
 
 Extract Angular app code from [step4-angular.zip](files/step4-angular.zip) into `./`
 
