@@ -1,3 +1,5 @@
+![](images/solution.png)
+
 # Prerequisites
 - [nodejs v10](https://nodejs.org/)
 - [Git client](https://git-scm.com/downloads)
