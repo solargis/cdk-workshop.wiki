@@ -138,6 +138,8 @@ Define CDK Lambda handler for Pin API: `./cdk/cdk-workshop-stack.ts`
 
 Define Pin API Endpoints: `./cdk/cdk-workshop-stack.ts`
 
+    import { addCorsOptions } from './cors.utils';
+
     const api = // ...
 
     const pinApi = api.root.addResource('pin');
