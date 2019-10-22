@@ -1,3 +1,5 @@
+![](images/png/step-7.png)
+
 Add npm dependencies:
 
     npm install --save sharp del @aws-cdk/aws-s3-notifications
