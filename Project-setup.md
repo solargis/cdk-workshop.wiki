@@ -46,6 +46,8 @@ Update stack name in `./cdk/cdk-workshop.ts`
       new CdkWorkshopStack(app, `cdk-workshop-${res.User.UserName}`);
     });
 
+Run **`cdk ls`** again to check if stack name is correct: `cdk-workshop-userXY`
+
 ## Deploy initial stack into AWS
 
     cdk deploy
