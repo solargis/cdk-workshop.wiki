@@ -113,3 +113,5 @@ Build and deploy
     cdk deploy
 
 - Test in browser
+
+#### Proceed to [[Step 5: Pin API|Step-5:-Pin-API]]
