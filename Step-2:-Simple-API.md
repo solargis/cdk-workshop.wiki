@@ -54,9 +54,6 @@ Pass user name from CDK app to stack:
     });
 
 `./cdk/cdk-workshop-stack.ts`
-
-    // ...
-    import { CfnOutput, Construct, Stack, StackProps } from '@aws-cdk/core'; 
  
     export interface CdkWorkshopStackProps extends StackProps {
       userName: string;
