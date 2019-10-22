@@ -1,3 +1,5 @@
+![](images/png/step-1.png)
+
 Add npm dependencies:
 
     npm install --save @aws-cdk/aws-s3 @aws-cdk/aws-s3-deployment app-root-path
