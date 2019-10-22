@@ -51,3 +51,5 @@ Build and deploy:
 
 - Open app in browser, test app: pin images, delete pins
 - Inspect resources in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console "userXY/userXYuserXY"): **S3**, **DynamoDB**
+
+#### Proceed to [[Step 7: Pin Thumbnails|Step-7:-Pin-Thumbnails]]
