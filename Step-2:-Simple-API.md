@@ -99,3 +99,5 @@ Deploy simple API:
 - Go to **Monitoring > View logs in CloudWatch** to inspect logs from lambda handler
 - Create test event: Select a test event > Configure test events > Select template "Amazon API Gateway AWS Proxy"
 - Run Lambda test in AWS Console
+
+#### Proceed to [[Step 3: Integrate Simple API into Simple web|Step-3:-Integrate-Simple-API-into-Simple-web]]
