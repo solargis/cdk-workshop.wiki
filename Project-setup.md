@@ -29,24 +29,6 @@ Run CDK commands:
 - **`cdk ls`** - list stacks in current CDK application
 - **`cdk synth`** - synthetize CloudFormation stack template
 - **`cdk diff`** - show changes between deployed CloudFormation stack and current stack in CDK code
-> `cdk diff` Shows unauthorized error, this is OK for now.
-
-## Add user to stack name
-
-Add npm dependency:
-
-    npm install --save aws-sdk
-
-Update stack name in `./cdk/cdk-workshop.ts`
-
-    import * as IAM from 'aws-sdk/clients/iam';
-
-    new IAM().getUser((err, res) => {
-      const app = new App();
-      new CdkWorkshopStack(app, `cdk-workshop-${res.User.UserName}`);
-    });
-
-Run **`cdk ls`** again to check if stack name is correct: `cdk-workshop-userXY`
 
 ## Deploy initial stack into AWS
 
