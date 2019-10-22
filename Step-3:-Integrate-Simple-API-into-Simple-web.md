@@ -156,3 +156,5 @@ Add CORS header to hello API: `./lib/api/hello-lambda.ts`
       cdk deploy
 
 - Test in browser
+
+#### Proceed to [[Step 4: Simple Angular app|Step-4:-Simple-Angular-app]] or fast forward to [[Step 8: Local development environment|Step-8:-Local-development-environment]]
