@@ -1,4 +1,4 @@
-![](image/png/step-2.png)
+![](images/png/step-2.png)
 
 Add npm dependencies:
 
