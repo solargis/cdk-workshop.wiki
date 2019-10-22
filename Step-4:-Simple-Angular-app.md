@@ -1,3 +1,5 @@
+![](images/png/step-4.png)
+
 ## 4.1 Basic Angular setup
 
 Install Angular CLI:
