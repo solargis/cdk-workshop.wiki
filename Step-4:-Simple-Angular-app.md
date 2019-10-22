@@ -47,12 +47,6 @@ Add build scripts into `./package.json`
       "web:build": "trash dist/web && ng build --aot --prod"
     },
 
-Test Angular production build:
-- `npm run web:build`
-- `npm install -g http-server`
-- `http-server dist/web` (Ctrl+C to stop)
-- Open in browser: http://localhost:8080
-
 Build and deploy
 
     npm run build
