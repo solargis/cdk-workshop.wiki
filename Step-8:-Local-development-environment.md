@@ -1,3 +1,5 @@
+![](images/png/step-8.png)
+
 > NOTE: Java JRE 1.8+ is required to run [AWS DynamoDB Local](https://github.com/99xt/serverless-dynamodb-local#readme)
 
 Add npm dependencies:
