@@ -58,7 +58,7 @@ Run **`cdk ls`** again to check if stack name is correct: `cdk-workshop-userXY`
   > region switch is located in the header on the right side
 - Navigate to **Services > CloudFormation** and check stack creation status
 
-### Proceed to [Step 1: Simple web](Step-1:-Simple-web)
+### Proceed to [[Step 1: Simple web|Step-1:-Simple-web]]
 
 ***
 
