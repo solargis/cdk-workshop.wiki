@@ -1,3 +1,5 @@
+![](image/png/step-2.png)
+
 Add npm dependencies:
 
     npm install --save @aws-cdk/aws-apigateway @aws-cdk/aws-lambda aws-lambda
