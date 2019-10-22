@@ -1,3 +1,5 @@
+![](images/png/step-3.png)
+
 Add npm dependencies:
 
     npm install --save @aws-cdk/aws-cloudformation cfn-response
