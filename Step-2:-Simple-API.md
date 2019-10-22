@@ -41,28 +41,6 @@ Build API code:
 
 - Check the compiled code in `./dist/api`
 
-Pass user name from CDK app to stack: 
-
-`./cdk/cdk-workshop.ts`
-
-    // ...imports omitted
-
-    new IAM().getUser((err, res) => {
-      const userName = res.User.UserName;
-      const app = new App();
-      new CdkWorkshopStack(app, `cdk-workshop-${userName}`, { userName });
-    });
-
-`./cdk/cdk-workshop-stack.ts`
- 
-    export interface CdkWorkshopStackProps extends StackProps {
-      userName: string;
-    }
- 
-    export class CdkWorkshopStack extends Stack {
-      constructor(scope: Construct, id: string, props: CdkWorkshopStackProps) {
-        // ...
-
 Define cloud resources for API: `./cdk/cdk-workshop-stack.ts`
 
     import { LambdaIntegration, RestApi } from '@aws-cdk/aws-apigateway';
