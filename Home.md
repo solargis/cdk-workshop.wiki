@@ -1,4 +1,4 @@
-![](images/svg/solution.svg)
+![](images/png/solution.png)
 
 # Prerequisites
 - [nodejs v10](https://nodejs.org/)
