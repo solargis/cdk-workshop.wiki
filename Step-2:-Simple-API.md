@@ -66,6 +66,7 @@ Pass user name from CDK app to stack:
 Define cloud resources for API: `./cdk/cdk-workshop-stack.ts`
 
     import { LambdaIntegration, RestApi } from '@aws-cdk/aws-apigateway';
+    import { Code, Function, Runtime } from '@aws-cdk/aws-lambda';
     // ...
     
     // reference to compiled API code
