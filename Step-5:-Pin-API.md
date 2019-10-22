@@ -1,3 +1,5 @@
+![](images/png/step-5.png)
+
 Add npm dependencies:
 
     npm install --save uuid @aws-cdk/aws-dynamodb
