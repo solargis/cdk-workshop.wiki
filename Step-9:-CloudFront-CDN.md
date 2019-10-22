@@ -1,3 +1,5 @@
+![](images/png/step-9.png)
+
 Add npm dependencies:
 
     npm install --save @aws-cdk/aws-cloudfront
