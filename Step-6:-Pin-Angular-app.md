@@ -1,3 +1,5 @@
+![](images/png/step-6.png)
+
 Add npm dependencies:
 
     npm install --save @angular/cdk @angular/material @ngxs/store leaflet lodash.isequal ngx-filesize@1.1.4
