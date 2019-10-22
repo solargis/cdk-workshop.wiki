@@ -166,3 +166,5 @@ Build API and deploy
 
 - Test again in browser: https://XXXXXXXXXX.execute-api.eu-central-1.amazonaws.com/prod/pin
 - Check resources in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console "userXY/userXYuserXY"): **S3** imagebucket, **DynamoDB** pintable
+
+#### Proceed to [[Step 6: Pin Angular app|Step-6:-Pin-Angular-app]]
