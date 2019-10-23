@@ -24,32 +24,7 @@ Add npm dependencies:
 
     npm install --save @aws-cdk/aws-cloudformation cfn-response
 
-### Tasks
-
-Update simple web - show message from hello API: `./lib/web/index.html`
-
-    <html>
-      <head>
-        <!-- placeholder for API url -->
-        <meta name="x-api-base" content="/">
-      </head>
-      <body>
-        Hello from CDK
-        <pre id="helloResponse"></pre>
-      </body>
-      <script>
-        const apiBase = document.querySelector("meta[name='x-api-base']").getAttribute("content");
-     
-        const xmlhttp = new XMLHttpRequest();
-        xmlhttp.onreadystatechange = function() {
-          if (xmlhttp.readyState == XMLHttpRequest.DONE && xmlhttp.status == 200) {
-            document.getElementById("helloResponse").innerHTML = xmlhttp.responseText;
-          }
-        };
-        xmlhttp.open('GET', apiBase + 'hello', true);
-        xmlhttp.send();
-      </script>
-    </html>
+### 3.1 Create `WebIndex` resource
 
 Add `WebIndex` lambda code: `./cdk/web-index-lambda.js`
 
@@ -151,6 +126,33 @@ Add `WebIndex` CDK construct: `./cdk/web-index.ts`
         });
       }
     }
+
+### 3.2 Integrate API into web
+
+Update simple web - show message from hello API: `./lib/web/index.html`
+
+    <html>
+      <head>
+        <!-- placeholder for API url -->
+        <meta name="x-api-base" content="/">
+      </head>
+      <body>
+        Hello from CDK
+        <pre id="helloResponse"></pre>
+      </body>
+      <script>
+        const apiBase = document.querySelector("meta[name='x-api-base']").getAttribute("content");
+     
+        const xmlhttp = new XMLHttpRequest();
+        xmlhttp.onreadystatechange = function() {
+          if (xmlhttp.readyState == XMLHttpRequest.DONE && xmlhttp.status == 200) {
+            document.getElementById("helloResponse").innerHTML = xmlhttp.responseText;
+          }
+        };
+        xmlhttp.open('GET', apiBase + 'hello', true);
+        xmlhttp.send();
+      </script>
+    </html>
 
 Integrate `WebIndex` into the stack: `./cdk/cdk-workshop-stack`
 
