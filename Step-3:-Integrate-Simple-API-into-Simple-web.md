@@ -129,6 +129,19 @@ Add `WebIndex` CDK construct: `./cdk/web-index.ts`
 
 ### 3.2 Integrate API into web
 
+Integrate `WebIndex` into the stack: `./cdk/cdk-workshop-stack`
+
+    import { WebIndex } from './web-index';
+ 
+    const webDeployment = new BucketDeployment // ...
+
+    const webIndex = new WebIndex(this, 'WebIndex', {
+      apiBaseUrl: api.url, 
+      source: webSource,
+      bucket: webBucket
+    });
+    webIndex.node.addDependency(webDeployment);
+
 Update simple web - show message from hello API: `./lib/web/index.html`
 
     <html>
@@ -153,19 +166,6 @@ Update simple web - show message from hello API: `./lib/web/index.html`
         xmlhttp.send();
       </script>
     </html>
-
-Integrate `WebIndex` into the stack: `./cdk/cdk-workshop-stack`
-
-    import { WebIndex } from './web-index';
- 
-    const webDeployment = new BucketDeployment // ...
-
-    const webIndex = new WebIndex(this, 'WebIndex', {
-      apiBaseUrl: api.url, 
-      source: webSource,
-      bucket: webBucket
-    });
-    webIndex.node.addDependency(webDeployment);
 
 Add CORS header to hello API: `./lib/api/hello-lambda.ts`
 
