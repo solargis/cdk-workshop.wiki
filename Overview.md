@@ -6,15 +6,17 @@ Cloud resources and deployment into the cloud will be fully managed by **infrast
 
 Online application [DEMO](https://cdk-workshop.solargis.com)
 
-## Architecture
+## Solution design
 ![](images/svg/solution.svg)
 
-**AWS Cloud resources**
-- [S3 buckets](https://aws.amazon.com/s3/)
-- [DynamoDB table](https://aws.amazon.com/dynamodb/)
-- [Lambda functions](https://aws.amazon.com/lambda/)
-- [Lambda layer](https://docs.aws.amazon.com/lambda/latest/dg/configuration-layers.html)
-- [CloudFront CDN](https://aws.amazon.com/cloudfront/)
+**Cloud resources**
+- [AWS S3 buckets](https://aws.amazon.com/s3/) - File storage
+- [AWS DynamoDB table](https://aws.amazon.com/dynamodb/) - Document database
+- [AWS Lambda functions](https://aws.amazon.com/lambda/) - Backend code
+- [AWS Lambda layer](https://docs.aws.amazon.com/lambda/latest/dg/configuration-layers.html) - Binary dependencies
+- [AWS API Gateway](https://aws.amazon.com/api-gateway/) - API integration
+- [AWS CloudFront](https://aws.amazon.com/cloudfront/) - Global content delivery network (CDN)
+- [AWS CloudFormation](https://aws.amazon.com/cloudformation/) - Management of cloud infrastructure
 
 ## Prerequisites
 - [nodejs v10](https://nodejs.org/)
