@@ -21,7 +21,7 @@ Add npm dependencies:
     npm install --save @aws-cdk/aws-apigateway @aws-cdk/aws-lambda aws-lambda
     npm install --save-dev @types/aws-lambda
 
-### Tasks
+### 2.1 Create simple API
 
 Add Lambda handler code: `./lib/api/hello-lambda.ts`
 
