@@ -1,5 +1,23 @@
 ![](images/png/step-6.png)
 
+In this step we will integrate an Angular map application, which uses Pin API to manage pins. 
+
+[Leaflet](https://leafletjs.com/) map is used to display pins, interactively select existing pins, or create new pins. We use [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org/) geocoder to reverse-geocode pins locations, and to search for locations by address.
+
+Code for the Angular application is out of scope of this workshop and is fully provided.
+
+### Fast-forward to this step (optional)
+
+    git checkout step-3/pin-angular
+    npm install
+
+> NOTE: if you have uncommited work in project repository it is not possible to checkout new Git branch, you have 3 options:
+> - `git stash` - move all local changes into a 'drawer', more info [here](https://git-scm.com/book/en/v1/Git-Tools-Stashing)
+> - `git commit -a -m "my change"` - commit all changes to local branch
+> - `git reset --hard HEAD` - remove all local changes
+
+### Preparation (skip if fast-forwarded)
+
 Add npm dependencies:
 
     npm install --save @angular/cdk @angular/material @ngxs/store leaflet lodash.isequal ngx-filesize@1.1.4
@@ -22,7 +40,9 @@ Extract Angular Pin app code from [step6-pin-angular.zip](files/step6-pin-angula
     ./lib/web/src/app/app.module.ts                       - updated root app module
     ./lib/web/src/styles.scss                             - added Material theme to styles
 
-Delete initial `AppComponent` - `./lib/web/src/app/app.component.ts`
+### 6.1 Integrate Angular app
+
+If not yet removed, delete initial `AppComponent` - `./lib/web/src/app/app.component.ts`
 
 Set path for shared code: `./lib/tsconfig.web.json`
 
@@ -49,7 +69,9 @@ Build and deploy:
     npm run build
     cdk deploy
 
+### Test
+
 - Open app in browser, test app: pin images, delete pins
 - Inspect resources in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console "userXY/userXYuserXY"): **S3**, **DynamoDB**
 
-#### Proceed to [[Step 7: Pin Thumbnails|Step-7:-Pin-Thumbnails]]
+### Next [[Step 7: Pin Thumbnails|Step-7:-Pin-Thumbnails]]
