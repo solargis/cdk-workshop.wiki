@@ -103,7 +103,6 @@ Add config provider in Angular module: `./lib/web/src/app/app.module.ts`
         HttpClientModule
       ],
       providers: [
-        // provide Config via configFactory
         { provide: Config, useFactory: configFactory, deps: [Meta] }
       ],
 
