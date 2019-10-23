@@ -31,6 +31,8 @@ Online application [DEMO](https://cdk-workshop.solargis.com)
 
 ## Workshop steps
 
+Start with the [[Project setup|Project-setup]] and follow with workshop steps. 
+
 - [[Project setup|Project-setup]]
 - [[Step 1: Simple web|Step-1:-Simple-web]]
 - [[Step 2: Simple API|Step-2:-Simple-API]]
@@ -42,3 +44,22 @@ Online application [DEMO](https://cdk-workshop.solargis.com)
 - [[Step 8: Local development environment|Step-8:-Local-development-environment]]
 - [[Step 9: CloudFront CDN|Step-9:-CloudFront-CDN]]
 - [[Step X: Cleanup|Step-X:-Cleanup]]
+
+Some steps contains provided source code as zip archive. Extract the zip into the root project directory.
+> Default behavior in Windows is that existing files are not replaced when extracting archive, so better will be to extract the zip into different folder and move files to project directory.
+
+### Working with Git branches
+
+Only [[Project setup|Project-setup]] is required one-time step. 
+
+All other steps can be fast-forwarded by checking out Git branch, e.g:
+
+    git checkout step-3/webindex
+    npm install
+
+And follow step instructions.
+
+> NOTE: if you have uncommited work in project repository it is not possible to checkout new Git branch, you have 3 options:
+> - `git stash` - move all local changes into a 'drawer', more info [here](https://git-scm.com/book/en/v1/Git-Tools-Stashing)
+> - `git commit -a -m "my change"` - commit all changes to local branch
+> - `git reset --hard HEAD` - remove all local changes
