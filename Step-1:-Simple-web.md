@@ -1,11 +1,19 @@
 ![](images/png/step-1.png)
 
+In this step we will create a simple static web, hosted in the cloud, in public S3 bucket.
+
+We will use simple `index.html` file, but the same setup will work for any static content, as we will use later for hosting an Angular application.
+
+### Preparation
+
 Add npm dependencies:
 
     npm install --save @aws-cdk/aws-s3 @aws-cdk/aws-s3-deployment app-root-path
     npm install --save-dev @types/app-root-path @types/node
 
 Create directory `./lib/web`
+
+### Tasks
 
 Add static HTML file to: `./lib/web/index.html`
 
@@ -49,6 +57,7 @@ Deploy stack with simple web:
 
     cdk deploy
 
+### Test
 - Open browser and navigate to web bucket URL returned as output `WebBucketUrl`
 - Check S3 bucket content in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console "userXY/userXYuserXY"): **Services > S3**
 
