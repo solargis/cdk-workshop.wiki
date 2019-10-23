@@ -21,7 +21,8 @@ Online application [DEMO](https://cdk-workshop.solargis.com)
 **Technologies used**
 - [Node.js](https://nodejs.org/en/) - JavaScript runtime for backend and CDK
 - [TypeScript](https://www.typescriptlang.org/) - Typed superset of JavaScript
-- [AWS SDK](https://aws.amazon.com/sdk-for-node-js/) - Tools for developing and managing applications on AWS
+- [AWS CDK](https://docs.aws.amazon.com/cdk/latest/guide/home.html) - Cloud development kit
+- [AWS SDK](https://aws.amazon.com/sdk-for-node-js/) - AWS software tools
 - [Angular](https://angular.io/) - Web framework
 - [Leaflet](https://leafletjs.com/) - Interactive maps
 - [sharp](https://sharp.pixelplumbing.com/en/stable/) - Image manipulation library
