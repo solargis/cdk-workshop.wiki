@@ -1,6 +1,22 @@
 ![](images/png/step-8.png)
 
+In this step we will configure all the environment to run on local machine. So we can easily test and develop the application without the build-deploy roundtrip to the cloud.
+
+For that purpose we will use [Serverless framework](https://serverless.com/) and its plugins to setup AWS resources locally. With hot-reload features of Angular CLI and Webpack we will configure a development mode supporting hot-code reload for both lambda code and angular code.
+
 > NOTE: Java JRE 1.8+ is required to run [AWS DynamoDB Local](https://github.com/99xt/serverless-dynamodb-local#readme)
+
+### Fast-forward to this step (optional)
+
+    git checkout step-8/local-env
+    npm install
+
+> NOTE: if you have uncommited work in project repository it is not possible to checkout new Git branch, you have 3 options:
+> - `git stash` - move all local changes into a 'drawer', more info [here](https://git-scm.com/book/en/v1/Git-Tools-Stashing)
+> - `git commit -a -m "my change"` - commit all changes to local branch
+> - `git reset --hard HEAD` - remove all local changes
+
+### 8.1 Configure local Serverless
 
 Add npm dependencies:
 
@@ -109,6 +125,8 @@ Set local API url (http://localhost:4000) as API base: `./lib/web/src/index.html
 
     <meta name="x-api-base" content="http://localhost:4000/">
 
+### 8.2 Support local endpoints in lambda code
+
 Update Lambda code to support local S3 endpoint: `./lib/api/utils/s3.utils.ts`
 
     const localEndpoint = process.env.S3_ENDPOINT as any;
@@ -154,6 +172,8 @@ Update Lambda code to support local DynamoDB endpoint:
       endpoint: process.env.DYNAMODB_ENDPOINT
     });
 
+### Test
+
 Launch local development environment:
 
     npm run dev
@@ -161,3 +181,5 @@ Launch local development environment:
 - Open app in browser: http://localhost:4200
 - Test local API: http://localhost:4000
 - Make changes in server code or lambda code, changes get applied
+
+### Next [[Step 9: CloudFront CDN|Step-9:-CloudFront-CDN]]
