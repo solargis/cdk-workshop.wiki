@@ -136,13 +136,11 @@ Integrate `WebIndex` into the stack: `./cdk/cdk-workshop-stack`
  
     const webDeployment = new BucketDeployment // ...
 
-    // properties required by WebIndex
     const webIndex = new WebIndex(this, 'WebIndex', {
-      apiBaseUrl: api.url, // pass API Gateway URL here
+      apiBaseUrl: api.url, 
       source: webSource,
       bucket: webBucket
     });
-    // defined dependency on webDeployment
     webIndex.node.addDependency(webDeployment);
 
 Add CORS header to hello API: `./lib/api/hello-lambda.ts`
