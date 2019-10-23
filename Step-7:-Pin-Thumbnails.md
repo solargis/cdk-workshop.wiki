@@ -1,5 +1,25 @@
 ![](images/png/step-7.png)
 
+In this step we will add asynchronous resizing of pin images into thumbnails, to be displayed inside of pin markers in the map.
+
+We will use S3 notification from image bucket as event source for thumbnail lambda, so each saved pin images will be converted into thumbnail. We will save thumbnails to the same S3 bucket as images.
+
+For resizing images we will use [sharp](https://sharp.pixelplumbing.com/en/stable/) image manipulation library. Sharp library uses binary dependencies, which has to be compiled in Lambda-compatible environment to work in Lambda properly. For that purpose we have prepared the sharp library as precompiled [Lambda layer](https://docs.aws.amazon.com/lambda/latest/dg/configuration-layers.html). 
+
+Thumbnail lambda code, angular code and sharp layer is provided, we will setup the cloud resources in CDK code and small update in webpack build.
+
+### Fast-forward to this step (optional)
+
+    git checkout step-7/pin-thumbnail
+    npm install
+
+> NOTE: if you have uncommited work in project repository it is not possible to checkout new Git branch, you have 3 options:
+> - `git stash` - move all local changes into a 'drawer', more info [here](https://git-scm.com/book/en/v1/Git-Tools-Stashing)
+> - `git commit -a -m "my change"` - commit all changes to local branch
+> - `git reset --hard HEAD` - remove all local changes
+
+### Preparation (skip if fast-forwarded)
+
 Add npm dependencies:
 
     npm install --save sharp del @aws-cdk/aws-s3-notifications
@@ -17,6 +37,8 @@ Extract code from [step7-pin-thumbnail.zip](files/step7-pin-thumbnail.zip) to `.
     ./lib/web/src/app/components/pin-marker.component.scss - styles for thumbnail map marker
     ./lib/web/src/app/components/pin-marker.component.ts   - thumbnail map marker component
     ./lib/web/src/app/utils/leaflet.utils.ts               - custom icon for Leaflet
+
+### 4.1 Thumbnail lambda setup
 
 Add thumbnail lambda into webpack API config: `./lib/webpack.api.js`
 
@@ -87,4 +109,8 @@ Build and deploy:
     npm run build
     cdk deploy
 
+### Test
+
 - Open app in browser and pin some images, thumbnails will be generated asynchronously
+
+### Next [[Step 8: Local development environment|Step-8:-Local-development-environment]]
