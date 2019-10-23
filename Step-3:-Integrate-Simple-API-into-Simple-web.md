@@ -1,8 +1,22 @@
 ![](images/png/step-3.png)
 
+### Fast-forward to this step (optional)
+
+    git checkout step-3/webindex
+    npm install
+
+> NOTE: if you have uncommited work in project repository it is not possible to checkout new Git branch, you have 3 options:
+> - `git stash` - move all local changes into a 'drawer', more info [here](https://git-scm.com/book/en/v1/Git-Tools-Stashing)
+> - `git commit -a -m "my change"` - commit all changes to local branch
+> - `git reset --hard HEAD` - remove all local changes
+
+### Preparation
+
 Add npm dependencies:
 
     npm install --save @aws-cdk/aws-cloudformation cfn-response
+
+### Tasks
 
 Update simple web - show message from hello API: `./lib/web/index.html`
 
@@ -148,10 +162,12 @@ Add CORS header to hello API: `./lib/api/hello-lambda.ts`
     statusCode: 200,
     headers: { "Access-Control-Allow-Origin": "*" },
 
-- Build API code and deploy
+Build API code and deploy
 
       npm run api:build
       cdk deploy
+
+### Test
 
 - Test in browser
 
