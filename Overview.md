@@ -19,10 +19,14 @@ Online application [DEMO](https://cdk-workshop.solargis.com)
 - [AWS CloudFormation](https://aws.amazon.com/cloudformation/) - Management of cloud infrastructure
 
 **Technologies used**
-- [Node.js](https://nodejs.org/en/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [AWS SDK](https://aws.amazon.com/sdk-for-node-js/)
-- [Angular](https://angular.io/)
+- [Node.js](https://nodejs.org/en/) - JavaScript runtime for backend and CDK
+- [TypeScript](https://www.typescriptlang.org/) - Typed superset of JavaScript
+- [AWS SDK](https://aws.amazon.com/sdk-for-node-js/) - Tools for developing and managing applications on AWS
+- [Angular](https://angular.io/) - Web framework
+- [Leaflet](https://leafletjs.com/) - Interactive maps
+- [sharp](https://sharp.pixelplumbing.com/en/stable/) - Image manipulation library
+- [webpack](https://webpack.js.org/) - code builder
+- [serverless](https://serverless.com/) - used for local testing only
 
 ## Workshop steps
 
