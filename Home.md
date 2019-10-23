@@ -28,3 +28,17 @@ Save provided AWS credentials to file (homedir): `~/.aws/credentials`
 
 > To use **own AWS account** - launch `cdk bootstrap` command first, to initialize CDK resources in the AWS.
 > It takes few minutes to complete. This is already done in the provided account. 
+
+### Workshop steps
+
+- [[Project setup|Project-setup]]
+- [[Step 1: Simple web|Step-1:-Simple-web]]
+- [[Step 2: Simple API|Step-2:-Simple-API]]
+- [[Step 3: Integrate Simple API into Simple web|Step-3:-Integrate-Simple-API-into-Simple-web]]
+- [[Step 4: Simple Angular app|Step-4:-Simple-Angular-app]]
+- [[Step 5: Pin API|Step-5:-Pin-API]]
+- [[Step 6: Pin Angular app|Step-6:-Pin-Angular-app]]
+- [[Step 7: Pin Thumbnails|Step-7:-Pin-Thumbnails]]
+- [[Step 8: Local development environment|Step-8:-Local-development-environment]]
+- [[Step 9: CloudFront CDN|Step-9:-CloudFront-CDN]]
+- [[Step X: Cleanup|Step-X:-Cleanup]]
