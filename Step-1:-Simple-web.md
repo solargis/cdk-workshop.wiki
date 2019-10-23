@@ -13,7 +13,7 @@ Add npm dependencies:
 
 Create directory `./lib/web`
 
-### Tasks
+### 1.1 Create simple web
 
 Add static HTML file to: `./lib/web/index.html`
 
