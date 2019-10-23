@@ -1,18 +1,20 @@
+# CDK Fullstack Workshop
+
 ![](images/svg/solution.svg)
 
-# Prerequisites
+## Prerequisites
 - [nodejs v10](https://nodejs.org/)
 - [Git client](https://git-scm.com/downloads)
 - IDE ([WebStorm](https://www.jetbrains.com/webstorm/download), [Visual Studio Code](https://code.visualstudio.com/), ...)
 - Java JRE 1.8+ (optional, for step-8 - local environment)
 
-# Environment setup
-## Install AWS CDK
+## Environment setup
+### Install AWS CDK
 `npm install -g aws-cdk`
 
 Verify install: `cdk --version` should return something like `1.13.1 (build 96cfc63)`
 
-## Setup AWS credentials
+### Setup AWS credentials
 Save provided AWS credentials to file (homedir): `~/.aws/credentials`
 
     [default]
