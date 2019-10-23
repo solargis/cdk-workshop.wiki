@@ -63,3 +63,5 @@ And follow step instructions.
 > - `git stash` - move all local changes into a 'drawer', more info [here](https://git-scm.com/book/en/v1/Git-Tools-Stashing)
 > - `git commit -a -m "my change"` - commit all changes to local branch
 > - `git reset --hard HEAD` - remove all local changes
+
+### Next [[Project setup|Project-setup]]
