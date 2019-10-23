@@ -1,9 +1,26 @@
 ![](images/png/step-2.png)
 
+In this step we will create simple API handled by Lambda function, which will return only hello message with current timestamp. 
+
+We will have simple web and simple API deployed in the cloud, but separated for now.
+
+### Fast-forward to this step (optional)
+
+    git checkout step-2/simple-api
+
+> NOTE: if you have uncommited work in project repository it is not possible to checkout new Git branch, you have 3 options:
+> - `git stash` - move all local changes into a 'drawer', more info [here](https://git-scm.com/book/en/v1/Git-Tools-Stashing)
+> - `git commit -a -m "my change"` - commit all changes to local branch
+> - `git reset --hard HEAD` - remove all local changes
+
+### Preparation
+
 Add npm dependencies:
 
     npm install --save @aws-cdk/aws-apigateway @aws-cdk/aws-lambda aws-lambda
     npm install --save-dev @types/aws-lambda
+
+### Tasks
 
 Add Lambda handler code: `./lib/api/hello-lambda.ts`
 
@@ -72,6 +89,8 @@ Check stack changes:
 Deploy simple API:
 
     cdk deploy
+
+### Test
 
 - Inspect Lambda in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console "userXY/userXYuserXY"): **Services > Lambda**
 - Go to **Monitoring > View logs in CloudWatch** to inspect logs from lambda handler
