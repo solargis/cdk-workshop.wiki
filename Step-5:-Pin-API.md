@@ -1,11 +1,34 @@
 ![](images/png/step-5.png)
 
+In this step we will implement Pin API - API for saving and managing Pins in the map. 
+
+Pin is a point in the map containing map coordinates, geocoding information and image metadata.
+For storing Pins we will use DynamoDB database and for storing pin images we will use S3 bucket.
+
+Pin API will have following endpoints:
+- `GET /pin` - get all pins with resolved public URLs to pin images
+- `POST /pin` - store new pin with image
+- `GET /pin/{pointUrl}` - get single pin with resolved public URL to image
+- `DELETE /pin/{pointUrl}` - delete pin and its image
+
+Pin API will be backed by single lambda handler `pin-lambda`, which will recognize operation by HTTP method and path.
+
+### Fast-forward to this step (optional)
+
+    git checkout step-5/pin-api
+    npm install
+
+> NOTE: if you have uncommited work in project repository it is not possible to checkout new Git branch, you have 3 options:
+> - `git stash` - move all local changes into a 'drawer', more info [here](https://git-scm.com/book/en/v1/Git-Tools-Stashing)
+> - `git commit -a -m "my change"` - commit all changes to local branch
+> - `git reset --hard HEAD` - remove all local changes
+
+### 5.1 Lambda API code (skip if fast-forwarded)
+
 Add npm dependencies:
 
     npm install --save uuid @aws-cdk/aws-dynamodb
     npm install --save-dev @types/uuid webpack webpack-cli ts-loader
-
-## 5.1 Lambda API code
 
 Extract API code from [step5-pin-api.zip](files/step5-pin-api.zip) to `./`
 
@@ -17,7 +40,7 @@ Extract API code from [step5-pin-api.zip](files/step5-pin-api.zip) to `./`
     ./lib/shared/utils/point.utils.ts           - Helper functions for LatLng points
     ./pin-request.json                          - example request body for: POST /pin
 
-## 5.2 Setup API build with Webpack
+### 5.2 Setup API build with Webpack
 
 Add webpack config file for API build: `./lib/webpack.api.js`
 
@@ -65,7 +88,7 @@ Update `api:build` script in `./package.json`
 - Build API code: `npm run api:build`
 - Check API production code in **`./dist/api`**
 
-## 5.3 Define cloud resources for Pin API
+### 5.3 Define cloud resources for Pin API
 
 Add CORS utils into `./cdk/cors.utils.ts`
 
@@ -161,12 +184,16 @@ Build API and deploy
     npm run api:build
     cdk deploy
 
+### Test
+
 - Test in browser: https://XXXXXXXXXX.execute-api.eu-central-1.amazonaws.com/prod/pin
-- Post new pin: POST /pin
+- [Linux / MAC only] Post new pin: POST /pin
 
       curl 'https://XXXXXXXXXX.execute-api.eu-central-1.amazonaws.com/prod/pin' -H 'Content-Type: application/json' -d @pin-request.json
 
 - Test again in browser: https://XXXXXXXXXX.execute-api.eu-central-1.amazonaws.com/prod/pin
 - Check resources in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console "userXY/userXYuserXY"): **S3** imagebucket, **DynamoDB** pintable
 
-#### Proceed to [[Step 6: Pin Angular app|Step-6:-Pin-Angular-app]]
+### Next
+
+Proceed to [[Step 6: Pin Angular app|Step-6:-Pin-Angular-app]]
