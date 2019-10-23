@@ -24,33 +24,6 @@ Online application [DEMO](https://cdk-workshop.solargis.com)
 - [AWS SDK](https://aws.amazon.com/sdk-for-node-js/)
 - [Angular](https://angular.io/)
 
-## Prerequisites
-- [nodejs v10](https://nodejs.org/)
-- [Git client](https://git-scm.com/downloads)
-- IDE ([WebStorm](https://www.jetbrains.com/webstorm/download), [Visual Studio Code](https://code.visualstudio.com/), ...)
-- Java JRE 1.8+ (optional, for step-8 - local environment)
-
-## Environment setup
-### Install AWS CDK
-`npm install -g aws-cdk`
-
-Verify install: `cdk --version` should return something like `1.13.1 (build 96cfc63)`
-
-### Setup AWS credentials
-Save provided AWS credentials to file (homedir): `~/.aws/credentials`
-
-    [default]
-    aws_access_key_id = XXXXXXXXXXXXXXXXXXXX
-    aws_secret_access_key = YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY
-    region = eu-central-1
-
-> To use **AWS profile** - prefix all cdk commands with `AWS_PROFILE=[myprofile]`
-> e.g. `AWS_PROFILE=sandbox cdk ls`<br>
-> `--profile [myprofile]` option will not work in this workshop setup
-
-> To use **own AWS account** - launch `cdk bootstrap` command first, to initialize CDK resources in the AWS.
-> It takes few minutes to complete. This is already done in the provided account. 
-
 ## Workshop steps
 
 - [[Project setup|Project-setup]]
