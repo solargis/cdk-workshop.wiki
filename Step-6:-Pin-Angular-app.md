@@ -8,7 +8,7 @@ Code for the Angular application is out of scope of this workshop and is fully p
 
 ### Fast-forward to this step (optional)
 
-    git checkout step-3/pin-angular
+    git checkout step-6/pin-angular
     npm install
 
 > NOTE: if you have uncommited work in project repository it is not possible to checkout new Git branch, you have 3 options:
