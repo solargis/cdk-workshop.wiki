@@ -6,6 +6,7 @@ Cloud resources and deployment into the cloud will be fully managed by **infrast
 
 Online application [DEMO](https://cdk-workshop.solargis.com)
 
+## Architecture
 ![](images/svg/solution.svg)
 
 ## Prerequisites
