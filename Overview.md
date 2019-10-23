@@ -9,6 +9,13 @@ Online application [DEMO](https://cdk-workshop.solargis.com)
 ## Architecture
 ![](images/svg/solution.svg)
 
+**AWS Cloud resources**
+- [S3 buckets](https://aws.amazon.com/s3/)
+- [DynamoDB table](https://aws.amazon.com/dynamodb/)
+- [Lambda functions](https://aws.amazon.com/lambda/)
+- [Lambda layer](https://docs.aws.amazon.com/lambda/latest/dg/configuration-layers.html)
+- [CloudFront CDN](https://aws.amazon.com/cloudfront/)
+
 ## Prerequisites
 - [nodejs v10](https://nodejs.org/)
 - [Git client](https://git-scm.com/downloads)
