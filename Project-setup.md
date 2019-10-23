@@ -67,4 +67,4 @@ Run CDK commands:
   > region switch is located in the header on the right side
 - Navigate to **Services > CloudFormation** and check stack creation status
 
-### Proceed to [[Step 1: Simple web|Step-1:-Simple-web]]
+### Next [[Step 1: Simple web|Step-1:-Simple-web]]
