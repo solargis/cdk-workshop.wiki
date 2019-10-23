@@ -61,4 +61,4 @@ Deploy stack with simple web:
 - Open browser and navigate to web bucket URL returned as output `WebBucketUrl`
 - Check S3 bucket content in [AWS Console](https://solargis-sandbox.signin.aws.amazon.com/console "userXY/userXYuserXY"): **Services > S3**
 
-#### Proceed to [[Step 2: Simple API|Step-2:-Simple-API]]
+Proceed to [[Step 2: Simple API|Step-2:-Simple-API]]
