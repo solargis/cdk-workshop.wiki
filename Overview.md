@@ -1,4 +1,4 @@
-# CDK Fullstack Workshop
+## CDK Fullstack Workshop
 
 This workshop will guide you step by step to create a fullstack javascript map application in the AWS cloud. 
 
