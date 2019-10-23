@@ -98,4 +98,6 @@ Deploy simple API:
 - Create test event: Select a test event > Configure test events > Select template "Amazon API Gateway AWS Proxy"
 - Run Lambda test in AWS Console
 
+### Next
+
 Proceed to [[Step 3: Integrate Simple API into Simple web|Step-3:-Integrate-Simple-API-into-Simple-web]]
