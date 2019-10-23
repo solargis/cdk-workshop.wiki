@@ -7,6 +7,7 @@ We will have simple web and simple API deployed in the cloud, but separated for 
 ### Fast-forward to this step (optional)
 
     git checkout step-2/simple-api
+    npm install
 
 > NOTE: if you have uncommited work in project repository it is not possible to checkout new Git branch, you have 3 options:
 > - `git stash` - move all local changes into a 'drawer', more info [here](https://git-scm.com/book/en/v1/Git-Tools-Stashing)
@@ -97,4 +98,4 @@ Deploy simple API:
 - Create test event: Select a test event > Configure test events > Select template "Amazon API Gateway AWS Proxy"
 - Run Lambda test in AWS Console
 
-#### Proceed to [[Step 3: Integrate Simple API into Simple web|Step-3:-Integrate-Simple-API-into-Simple-web]]
+Proceed to [[Step 3: Integrate Simple API into Simple web|Step-3:-Integrate-Simple-API-into-Simple-web]]
