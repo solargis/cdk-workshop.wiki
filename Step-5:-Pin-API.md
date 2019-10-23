@@ -13,6 +13,8 @@ Pin API will have following endpoints:
 
 Pin API will be backed by single lambda handler `pin-lambda`, which will recognize operation by HTTP method and path.
 
+We will setup [webpack](https://webpack.js.org/) build for API code, as `pin-lambda` uses other npm dependencies which needs to be deployed together with Lambda code.
+
 ### Fast-forward to this step (optional)
 
     git checkout step-5/pin-api
