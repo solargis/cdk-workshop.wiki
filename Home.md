@@ -1,5 +1,11 @@
 # CDK Fullstack Workshop
 
+This workshop will guide you step by step to create a fullstack javascript map application in the AWS cloud. 
+
+Cloud resources and deployment into the cloud will be fully managed by **infrastructure as code**: [AWS Cloud Development Kit](https://docs.aws.amazon.com/cdk/latest/guide/home.html)
+
+Online application [DEMO](https://cdk-workshop.solargis.com)
+
 ![](images/svg/solution.svg)
 
 ## Prerequisites
