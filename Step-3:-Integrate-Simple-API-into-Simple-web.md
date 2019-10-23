@@ -181,6 +181,6 @@ Build API code and deploy
 
 - Test in browser
 
-### Next
+### Next [[Step 4: Simple Angular app|Step-4:-Simple-Angular-app]]
 
-Proceed to [[Step 4: Simple Angular app|Step-4:-Simple-Angular-app]] or fast forward to [[Step 7: Pin Thumbnails|Step-7:-Pin-Thumbnails]]
+Or fast-forward to [[Step 7: Pin Thumbnails|Step-7:-Pin-Thumbnails]]
