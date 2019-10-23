@@ -1,5 +1,13 @@
 ![](images/png/step-3.png)
 
+In this step we will integrate API base URL into static web `index.html`. 
+
+API URL is resolved during the deployment of the API, so we need a custom CloudFormation resource which will get real API URL and patch the `x-api-base` meta tag in the `intex.html` of the static web, directly in S3 bucket.
+
+This custom resource is called `WebIndex` and we will just copy-paste its code and use it in our CDK stack.
+
+We will update `index.html` to call simple API and display the response.
+
 ### Fast-forward to this step (optional)
 
     git checkout step-3/webindex
@@ -171,4 +179,4 @@ Build API code and deploy
 
 - Test in browser
 
-#### Proceed to [[Step 4: Simple Angular app|Step-4:-Simple-Angular-app]] or fast forward to [[Step 7: Pin Thumbnails|Step-7:-Pin-Thumbnails]]
+Proceed to [[Step 4: Simple Angular app|Step-4:-Simple-Angular-app]] or fast forward to [[Step 7: Pin Thumbnails|Step-7:-Pin-Thumbnails]]
