@@ -66,6 +66,6 @@ And follow step instructions.
 
 ### Contacts
 
-Michal Moravčík: michal.moravcik ![](images/svg/at.svg) solargis.com
+Michal Moravčík: michal.moravcik <img src="images/svg/at.svg" width=30> solargis.com
 
 ### Next [[Project setup|Project-setup]]
