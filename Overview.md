@@ -68,12 +68,12 @@ And follow step instructions.
 
 Feel free to contact us with any questions or difficulties with workshop or used technologies:
 
-michal.moravcik<img src="images/svg/at.svg" width=15 style="color:blue">solargis.com
+michal.moravcik<img src="images/svg/at.svg" width=15>solargis.com
 
-milan.skuhra<img src="images/svg/at.svg" width=15 style="color:blue">solargis.com
+milan.skuhra<img src="images/svg/at.svg" width=15>solargis.com
 
-tomas.trungel<img src="images/svg/at.svg" width=15 style="color:blue">solargis.com
+tomas.trungel<img src="images/svg/at.svg" width=15>solargis.com
 
-branislav.cief<img src="images/svg/at.svg" width=15 style="color:blue">solargis.com
+branislav.cief<img src="images/svg/at.svg" width=15>solargis.com
 
 ### Next [[Project setup|Project-setup]]
