@@ -64,4 +64,8 @@ And follow step instructions.
 > - `git commit -a -m "my change"` - commit all changes to local branch
 > - `git reset --hard HEAD` - remove all local changes
 
+### Contacts
+
+Michal Moravčík: michal.moravcik ![](images/svg/at.svg) solargis.com
+
 ### Next [[Project setup|Project-setup]]
